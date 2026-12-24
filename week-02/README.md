@@ -13,27 +13,27 @@ Displays all available network interfaces and verifies their physical link opera
 
 ![ip link output](images/ip-link.png)
 
-> **Key Observation:** The primary active interface is identified as `eth0` in `UP` state[cite: 12].
+> **Key Observation:** The primary active interface is identified as `eth0` in `UP` state.
 
 ---
 
 ### 2. IP Address Verification (`ip addr`)
-Shows IPv4 and IPv6 addresses along with subnet parameters bound to each specific network device[cite: 13].
+Shows IPv4 and IPv6 addresses along with subnet parameters bound to each specific network device.
 * **Command:** `ip addr`
 
 ![ip addr output](images/ip-addr.png)
 
-> **Key Observation:** Interface `eth0` is assigned the IPv4 address `10.244.23.161/32`[cite: 13].
+> **Key Observation:** Interface `eth0` is assigned the IPv4 address `10.244.23.161/32`.
 
 ---
 
 ### 3. Routing Table Management (`ip route`)
-Examines the current kernel routing table and default gateway configurations to direct outbound traffic[cite: 11].
+Examines the current kernel routing table and default gateway configurations to direct outbound traffic.
 * **Command:** `ip route`
 
 ![ip route output](images/ip-route.png)
 
-> **Key Observation:** Non-local network traffic is routed through default gateway `169.254.1.1` via device `eth0`[cite: 11].
+> **Key Observation:** Non-local network traffic is routed through default gateway `169.254.1.1` via device `eth0`.
 
 ---
 
