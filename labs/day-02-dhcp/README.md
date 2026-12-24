@@ -1,25 +1,43 @@
-# Day 02: DHCP & Static IP
+# Day 02 — DHCP & Static IP Addressing
+
+| | |
+|---|---|
+| **Module** | Networking Fundamentals |
+| **Objective** | Determine how a workstation receives its IP configuration and explain when static addressing is required |
+| **Environment** | Windows 11, PowerShell 7, home network `192.168.1.0/24` |
+| **Tools** | `ipconfig /all` |
 
 ## Concepts
 
-- **DHCP** gives devices their IP configuration automatically: IP address,
-  subnet mask, default gateway and DNS server, for a limited **lease** time.
-- User devices use DHCP: easy and no address conflicts.
-- **Servers need a static IP address** — their address must never change,
-  otherwise services like DNS and Active Directory break.
+- **DHCP** assigns IP configuration automatically: address, subnet mask,
+  default gateway and DNS server, for a limited **lease** time.
+- User devices use DHCP: simple, centralised, no address conflicts.
+- **Servers require a static IP address.** If a DNS or domain controller
+  address changed, every client depending on it would break.
 - *Der Server braucht eine feste IP-Adresse.*
-- Security note: a rogue DHCP server can hand out wrong settings and
-  intercept traffic (DHCP spoofing).
 
-## Lab
+## Evidence
 
-```powershell
-ipconfig /all
-```
+**DHCP enabled on the workstation:**
 
-## What I found on my PC
+![DHCP enabled](./dhcp-enabled.png)
 
-- `DHCP activé: Oui` — my address comes automatically from the router.
+**Lease obtained Thursday, expiring Friday (24-hour lease):**
+
+![DHCP lease](./lease.png)
+
+## Results
+
+- `DHCP activé: Oui` — the workstation address is assigned automatically.
 - DHCP server and default gateway are the same device: `192.168.1.1`.
-- Lease obtained on Thursday, expiring Friday — a 24-hour lease that
-  renews automatically.
+- Lease duration: 24 hours, renewed automatically before expiry.
+
+## Security note
+
+A rogue DHCP server can distribute false gateway/DNS settings and intercept
+traffic (**DHCP spoofing**). Managed switches mitigate this with DHCP snooping.
+
+## Lessons learned
+
+Always verify assumptions with evidence: the address looked manual,
+but `ipconfig /all` proved it was leased by DHCP.
