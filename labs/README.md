@@ -1,0 +1,7 @@
+# Labs
+
+Hands-on labs from my System Admin training. Every lesson gets its own folder with the commands I ran, what I found, and the key concepts.
+
+| Day | Lab | Topic |
+|---|---|---|
+| 01 | [IP Address & DNS Basics](./day-01-ip-dns) | hostname, ipconfig, ping, nslookup |
