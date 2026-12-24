@@ -1,14 +1,8 @@
-# 🌐 Networking & Infrastructure Fundamentals
+# 🌐 Cloud & Networking Fundamentals
 
-## 📌 Project Overview
+Practical labs and notes on networking and cloud fundamentals for my path toward **Fachinformatiker für Systemintegration** and junior cloud/system administration roles.
 
-Practical labs and notes on networking fundamentals for my path toward **Fachinformatiker für Systemintegration** and junior cloud/system administration roles.
-
-Current focus: Linux networking with `iproute2` — interfaces, IP addresses and routing — documented with real terminal output from my lab environment.
-
----
-
-## 📅 Roadmap & Learning Tracks
+## 📡 Networking
 
 ### Week 1: Networking Fundamentals
 * 📁 [Week 01: Enterprise Networking Fundamentals](./week-01)
@@ -20,3 +14,8 @@ Current focus: Linux networking with `iproute2` — interfaces, IP addresses and
 * DNS and DHCP in a lab network
 * Subnetting practice with worked examples
 * Firewall basics (`ufw` / `nftables`)
+
+## ☁️ Cloud (AWS)
+
+* 📁 [AWS Cloud Labs: Cloud Basics & IAM](./aws)
+* Planned: EC2, VPC and subnets, S3, billing and pricing
