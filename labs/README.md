@@ -5,3 +5,4 @@ Hands-on labs from my System Admin training. Every lesson gets its own folder wi
 | Day | Lab | Topic |
 |---|---|---|
 | 01 | [IP Address & DNS Basics](./day-01-ip-dns) | hostname, ipconfig, ping, nslookup |
+| 02 | [DHCP & Static IP](./day-02-dhcp) | ipconfig /all, lease, gateway |
