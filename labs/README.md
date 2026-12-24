@@ -7,3 +7,4 @@ Hands-on labs from my System Admin training. Every lesson gets its own folder wi
 | 01 | [IP Address & DNS Basics](./day-01-ip-dns) | hostname, ipconfig, ping, nslookup |
 | 02 | [DHCP & Static IP](./day-02-dhcp) | ipconfig /all, lease, gateway |
 | 03 | [Troubleshooting: Media Disconnected](./day-03-troubleshooting) | ipconfig, ping, physical layer |
+| 04 | [Troubleshooting: DNS Failure](./day-04-dns-failure) | ping vs nslookup, fault isolation |
